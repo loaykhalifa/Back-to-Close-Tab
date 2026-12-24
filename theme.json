@@ -1,0 +1,12 @@
+{
+  "id": "zen-glance-back-to-close",
+  "name": "Back to Close Tab",
+  "description": "Close regular tabs and Glance on Back when there is no Back history. Pinned tabs and Essentials stay open.",
+  "version": "1.2",
+  "supportsUnload": true,
+  "scripts": {
+    "zen-glance-back-to-close.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  }
+}

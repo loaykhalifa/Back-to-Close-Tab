@@ -1,7 +1,12 @@
 {
   "id": "zen-glance-back-to-close",
   "name": "Back to Close Tab",
-  "description": "Close regular tabs and Glance on Back when there is no Back history. Pinned tabs and Essentials stay open.",
+  "author": "LOAYSAX",
+  "description": "Chrome-inspired Back behavior for Zen. Close regular tabs and Glance when there is no Back history. Pinned tabs and Essentials stay open.",
+  "homepage": "https://github.com/loaykhalifa/Back-to-Close-Tab",
+  "readme": "https://raw.githubusercontent.com/loaykhalifa/Back-to-Close-Tab/main/README.md",
+  "fork": ["zen"],
+  "tags": ["Tabs", "Back", "Glance", "Trackpad"],
   "version": "1.2",
   "supportsUnload": true,
   "scripts": {

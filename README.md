@@ -1,6 +1,10 @@
 # Back to Close Tab
 
+By [**LOAYSAX**](https://github.com/loaykhalifa).
+
 A mod for **Zen Browser**. Back returns to the previous page when the tab has one. With no Back history, Back closes an unpinned tab, including Glance. Pinned tabs and Essentials stay open.
+
+Pair it with [Open Nested Glance in a Tab](https://github.com/loaykhalifa/Open-Nested-Glance-in-a-Tab) for a Chrome-inspired tab workflow in Zen. A Glance shortcut inside a preview opens a regular tab. Back can close that tab and return you to the preview when there is no earlier page.
 
 | Current tab | What Back does |
 |---|---|
